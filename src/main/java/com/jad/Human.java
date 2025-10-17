@@ -8,8 +8,7 @@ public class Human {
         System.out.println("Je mange une " + pizza.getName());
     }
 
-    public AbstractPizza fetchPizza(PizzaFactory pizzaFactory) {
-        return pizzaFactory.make();
+    public AbstractPizza fetchPizza(PizzaFactory pizzeria, String pizzaName) {
+        return pizzeria.make(pizzaName);
     }
-
 }
